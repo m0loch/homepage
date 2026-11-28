@@ -4,37 +4,11 @@ import { styled } from '@mui/system';
 import TextSection from './common/textSection';
 import MainText from './common/mainText';
 
-import GitHubIcon from '@mui/icons-material/GitHub';
-import LinkedInIcon from '@mui/icons-material/LinkedIn';
-import MailOutlineIcon from '@mui/icons-material/MailOutline';
-import { ReactComponent as ItchIoIcon } from '../images/itchio-logo-textless-white.svg';
-
 const StyledContainer = styled('div')(
     () => ({
         display: "flex",
         flexDirection: "column",
         gap: "10px",
-    })
-);
-    
-const StyledContact = styled('a')(
-    () => ({
-        display: "flex",
-        flexDirection: "row",
-        height: "25px",
-        alignItems: "baseline",
-        columnGap: "8px",
-    })
-);
-
-const StyledItchIoIcon = styled(ItchIoIcon)(
-    () => ({
-        userSelect: "none",
-        width: "1em",
-        height: "1em",
-        display: "inline-block",
-        fill: "currentColor",
-        flexShrink: 0,
     })
 );
 
