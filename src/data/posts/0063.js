@@ -194,6 +194,9 @@ function StatefulPost() {
                 <ol>
                     <BookmarkLink id="FinalFantasy15" isTitle>Final Fantasy XV</BookmarkLink>
                     <li><BookmarkLink id="FF15Nutshell" onPreClick={() => forcePanelOpen(15)}>A bit of context</BookmarkLink></li>
+                    <li><BookmarkLink id="FF15Mechanics" onPreClick={() => forcePanelOpen(15)}>The mechanics</BookmarkLink></li>
+                    <li><BookmarkLink id="FF15Game" onPreClick={() => forcePanelOpen(15)}>The game</BookmarkLink></li>
+                    <li><BookmarkLink id="FF15Cast" onPreClick={() => forcePanelOpen(15)}>The cast</BookmarkLink></li>
                     <li><BookmarkLink id="FF15Cards" onPreClick={() => forcePanelOpen(15)}>The cards</BookmarkLink></li>
                 </ol>
                 <ol>
@@ -433,7 +436,7 @@ function StatefulPost() {
 const post = {
     title: "The. Biggest. Post. Ever.",
     date: new Date("2025-07-12"),
-    lastUpdate: new Date("2026-08-02"),
+    lastUpdate: new Date("2026-12-05"),
     smartContent: <StatefulPost />,
     signature: `Romeo`
 };
