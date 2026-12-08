@@ -10,7 +10,7 @@ const post = {
     date: new Date("2026-09-03"),
     smartContent: (
         <>
-            <p>As you may imagine, I'm playing the New Game+ of Final Fantasy XV to finish <Link to="/posts/0063">that</Link> interminable post.</p>
+            <p>As you may imagine, I'm playing the New Game+ of Final Fantasy XV to finish <Link reloadDocument to="/posts/63">that</Link> interminable post.</p>
             <br/>
             <p>In the meanwhile, my big deadline at work went by <i>almost</i> without big issues, so I've randomly decided to take a couple of days off this week and the next one.</p>
             <br/>
