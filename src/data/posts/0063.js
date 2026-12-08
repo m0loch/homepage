@@ -436,7 +436,7 @@ function StatefulPost() {
 const post = {
     title: "The. Biggest. Post. Ever.",
     date: new Date("2025-07-12"),
-    lastUpdate: new Date("2026-12-05"),
+    lastUpdate: new Date("2026-12-08"),
     smartContent: <StatefulPost />,
     signature: `Romeo`
 };
